@@ -20,3 +20,5 @@ I build working systems for due diligence, agent orchestration and investment ri
 - Engineering: each README has Security and Known limitations sections.
 
 Certain professional engagements and implementation details remain confidential under contractual and NDA obligations.
+
+Contact: obywans@gmail.com
