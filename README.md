@@ -10,9 +10,15 @@ I build working systems for due diligence, agent orchestration and investment ri
 
 | Project | What it does | Stack | Release |
 |---|---|---|---|
-| [Verbatix Corporate Intelligence](https://github.com/obywans/verbatix-corporate-intelligence) | Entity and ownership records, evidence-backed claims and risk signals, GLEIF ingestion, reports with human approval | FastAPI, PostgreSQL, Alembic, JWT | v0.1.1 |
-| [Verbatix Agentic AI Platform](https://github.com/obywans/verbatix-agentic-platform) | Agents with explicit tool permissions, MCP client, pgvector RAG, workflows with retries and human approval, run logs, evaluations | FastAPI, PostgreSQL + pgvector, MCP | v0.1.0 |
-| [Verbatix Investment Risk Intelligence](https://github.com/obywans/verbatix-investment-risk) | Ratios from ESEF filings, documented risk scoring, scenarios, scheduled alerts, reports that separate calculated figures from AI text | FastAPI, PostgreSQL, ECB and World Bank data | v0.1.0 |
+| [Verbatix Corporate Intelligence](https://github.com/obywans/verbatix-corporate-intelligence) | Entity and ownership records, evidence-backed claims and risk signals, GLEIF ingestion, reports with human approval | FastAPI, PostgreSQL, Alembic, JWT, MCP server | v0.2.1 |
+| [Verbatix Agentic AI Platform](https://github.com/obywans/verbatix-agentic-platform) | Agents with explicit tool permissions, MCP client, pgvector RAG, workflows with retries and human approval, run logs, evaluations | FastAPI, PostgreSQL + pgvector, MCP client and server | v0.2.2 |
+| [Verbatix Investment Risk Intelligence](https://github.com/obywans/verbatix-investment-risk) | Ratios from ESEF filings, documented risk scoring, scenarios, scheduled alerts, reports that separate calculated figures from AI text | FastAPI, PostgreSQL, ECB and World Bank data, MCP server | v0.2.1 |
+
+## Run them
+
+- Docker images for linux/amd64 and linux/arm64 are on ghcr.io (`ghcr.io/obywans/<repository>`). They run with Docker on Linux, macOS and Windows.
+- Each project has an MCP server (stdio) and an OpenAPI file, so an AI client can call the same API. The MCP servers expose no approval, user-management or delete tool.
+- CI installs each project on Ubuntu, Windows and macOS. The full test suite runs on Ubuntu with PostgreSQL. Each README lists what is and is not verified.
 
 ## How to read these repositories
 - Code: architecture diagram, tests and documentation in each README.
