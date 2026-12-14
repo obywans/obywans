@@ -4,8 +4,6 @@ AI-Native Business & Technology Consultant. Corporate Intelligence, Enterprise A
 
 I build working systems for due diligence, agent orchestration and investment risk. Each repository below runs from a clean Docker Compose start, has automated tests and a CI workflow, and lists its known limitations in the README.
 
-- Website: [resitadata.com](https://www.resitadata.com)
-
 ## Projects
 
 | Project | What it does | Stack | Release |
