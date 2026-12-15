@@ -8,9 +8,9 @@ I build working systems for due diligence, agent orchestration and investment ri
 
 | Project | What it does | Stack | Release |
 |---|---|---|---|
-| [Verbatix Corporate Intelligence](https://github.com/obywans/verbatix-corporate-intelligence) | Entity and ownership records, evidence-backed claims and risk signals, GLEIF and Czech and Polish registry ingestion, reports with human approval | FastAPI, PostgreSQL, Alembic, JWT, MCP server | v0.3.2 |
-| [Verbatix Agentic AI Platform](https://github.com/obywans/verbatix-agentic-platform) | Agents with explicit tool permissions, MCP client, pgvector RAG, workflows with retries and human approval, run logs, evaluations | FastAPI, PostgreSQL + pgvector, MCP client and server | v0.2.4 |
-| [Verbatix Investment Risk Intelligence](https://github.com/obywans/verbatix-investment-risk) | Ratios from ESEF filings, documented risk scoring, scenarios, scheduled alerts, reports that separate calculated figures from AI text | FastAPI, PostgreSQL, ECB and World Bank data, MCP server | v0.3.2 |
+| [Verbatix Corporate Intelligence](https://github.com/obywans/verbatix-corporate-intelligence) | Entity and ownership records, evidence-backed claims and risk signals, GLEIF and Czech and Polish registry ingestion, reports with human approval | FastAPI, PostgreSQL, Alembic, JWT, MCP server | v0.3.3 |
+| [Verbatix Agentic AI Platform](https://github.com/obywans/verbatix-agentic-platform) | Agents with explicit tool permissions, MCP client, pgvector RAG, workflows with retries and human approval, run logs, evaluations | FastAPI, PostgreSQL + pgvector, MCP client and server | v0.2.5 |
+| [Verbatix Investment Risk Intelligence](https://github.com/obywans/verbatix-investment-risk) | Ratios from ESEF filings, documented risk scoring, scenarios, scheduled alerts, reports that separate calculated figures from AI text | FastAPI, PostgreSQL, ECB and World Bank data, MCP server | v0.3.3 |
 
 ## Run them
 
