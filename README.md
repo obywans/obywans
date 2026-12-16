@@ -4,7 +4,21 @@ AI-Native Business & Technology Consultant. Corporate Intelligence, Enterprise A
 
 I build working systems for due diligence, agent orchestration and investment risk. Each repository below runs from a clean Docker Compose start, has automated tests and a CI workflow, and lists its known limitations in the README.
 
-## Projects
+## All public projects
+
+| Project | Repository | Page |
+|---|---|---|
+| Cairward | [obywans/cairward](https://github.com/obywans/cairward) | [Project page](https://obywans.github.io/cairward/) |
+| A.E.G.I.S. | [obywans/AEGIS](https://github.com/obywans/AEGIS) | [Project page](https://obywans.github.io/AEGIS/) |
+| HumanTouch | [obywans/human-touch](https://github.com/obywans/human-touch) | [Project page](https://obywans.github.io/human-touch/) |
+| SubtitleHub | [obywans/subtitle-hub](https://github.com/obywans/subtitle-hub) | [Project page](https://obywans.github.io/subtitle-hub/) |
+| Verbatix Corporate Intelligence | [obywans/verbatix-corporate-intelligence](https://github.com/obywans/verbatix-corporate-intelligence) | [Project page](https://obywans.github.io/verbatix-corporate-intelligence/) |
+| Verbatix Investment Risk | [obywans/verbatix-investment-risk](https://github.com/obywans/verbatix-investment-risk) | [Project page](https://obywans.github.io/verbatix-investment-risk/) |
+| Verbatix Agentic AI Platform | [obywans/verbatix-agentic-platform](https://github.com/obywans/verbatix-agentic-platform) | [Project page](https://obywans.github.io/verbatix-agentic-platform/) |
+
+Home page with plain-word descriptions: https://obywans.github.io/
+
+## Verbatix platforms
 
 | Project | What it does | Stack | Release |
 |---|---|---|---|
@@ -35,6 +49,7 @@ For readers without technical knowledge: what each project does, who it is for, 
 | <img src="https://obywans.github.io/img/verbatix-corporate-intelligence.jpg" alt="Verbatix Corporate Intelligence" width="200"> | [Verbatix Corporate Intelligence](https://github.com/obywans/verbatix-corporate-intelligence) | Checks a company before you do business with it. It shows who owns the company, which companies it is linked to and which risks exist. Each statement must point to its proof: the source and the date. A person must approve the final report. The data comes from official public registers. | Banks, investors, lawyers and consultants. | Not for home use. It is a server program for companies. |
 | <img src="https://obywans.github.io/img/verbatix-investment-risk.jpg" alt="Verbatix Investment Risk" width="200"> | [Verbatix Investment Risk](https://github.com/obywans/verbatix-investment-risk) | Shows how healthy a European company is. It reads the official annual accounts and economic data from the European Central Bank and the World Bank. It calculates 20 financial indicators and a risk score from 0 to 100. It tests 'what if' cases, for example lower sales or higher interest rates. It sends an alert when a number changes. | Investors and financial analysts. | Not for home use. It is a server program for companies. |
 | <img src="https://obywans.github.io/img/verbatix-agentic-platform.jpg" alt="Verbatix Agentic AI Platform" width="200"> | [Verbatix Agentic AI Platform](https://github.com/obywans/verbatix-agentic-platform) | A control room for AI assistants that do work for a company. Each assistant can use only the tools you allow and read only the documents you give it. Risky actions wait until a person approves them. The system records every step, and tests measure how well each assistant works. | Companies that use AI assistants. | Not for home use. It is a server program for companies. |
+| | [Cairward](https://github.com/obywans/cairward) | An independent business advisor for any AI assistant. You describe a business idea. It asks a few questions, checks the facts it can, tries to prove that the idea fails, and gives a short verdict: for example, do not invest yet. It also says if a bank would lend. It never invents data, and it says when it has not verified something. | Anyone who thinks about starting a business or making an investment. | Yes, if you already use an AI assistant. The project page shows how to add it. |
 
 Certain professional engagements and implementation details remain confidential under contractual and NDA obligations.
 
