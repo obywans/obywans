@@ -25,7 +25,7 @@ I build working systems for due diligence, agent orchestration and investment ri
 
 ## All projects in plain words
 
-For readers without technical knowledge: what each project does, who it is for, and if you can use it. A short glossary (repository, open source, plugin, Docker and more) is on https://obywans.github.io/ in English, Spanish and Romanian.
+For readers without technical knowledge: what each project does, who it is for, and if you can use it. A short glossary (repository, open source, plugin, Docker and more) is on https://obywans.github.io/.
 
 | | Project | What it does | For whom | Can I use it? |
 |---|---|---|---|---|
